@@ -16,6 +16,9 @@ const common = {
   context: webRoot,
   resolve: {
     extensions: ['.tsx', '.ts', '.js', '.mjs'],
+    // Monaco 0.58 imports a vendored DOMPurify. Use the patched npm package
+    // instead so the lockfile's security override also applies to the bundle.
+    alias: {'./dompurify/dompurify.js$': 'dompurify'},
     fallback: {fs: false, path: false, module: false}
   },
   plugins: [stripNodeScheme],
