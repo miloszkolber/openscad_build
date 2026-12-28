@@ -38,7 +38,7 @@ The `Build image` workflow runs on pushes, pull requests, manual dispatch and ev
 - `ghcr.io/miloszkolber/openscad:latest`
 - `ghcr.io/miloszkolber/openscad:sha-<commit>`
 
-Dependabot checks npm packages, Docker base images and GitHub Actions weekly. The runtime image uses Node 26 on a distroless base; TypeScript 7 performs typechecking while TypeScript 6 remains the ESLint and ts-loader API.
+Dependabot checks npm packages, Docker base images and GitHub Actions weekly. The runtime image uses Node 26 on a distroless base. TypeScript 7 performs typechecking and web transpilation, while ESLint uses TypeScript 6.
 
 ## Development
 

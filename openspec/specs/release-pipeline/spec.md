@@ -72,7 +72,8 @@ Dependabot SHALL cover npm packages, the Docker base image and GitHub Actions we
 #### Scenario: TypeScript split
 - **WHEN** the dependency graph is resolved
 - **THEN** `typescript7` provides TypeScript 7 for typecheck and MCP builds
-- **AND** `typescript` stays on 6.x for ESLint and ts-loader while `typescript-eslint` lacks TypeScript 7 support
+- **AND** `typescript` stays on 6.x for ESLint while `typescript-eslint` lacks TypeScript 7 support
+- **AND** ts-loader uses its workspace-local TypeScript 7 peer for web transpilation
 
 ### Requirement: Deployment example
 The Compose example SHALL pull the published image and expose the documented environment variables.

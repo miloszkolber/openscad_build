@@ -27,7 +27,7 @@ Do not expose shell execution or raw OpenSCAD CLI arguments. Build arguments onl
 
 ## Build and release
 
-`package.json` is an npm workspace root. `npm ci` installs `mcp` and `web`; `npm run build` builds both. `mcp/` typechecks and builds with TypeScript 7. ESLint and ts-loader use TypeScript 6 because `typescript-eslint` does not support TypeScript 7 yet.
+`package.json` is an npm workspace root. `npm ci` installs `mcp` and `web`; `npm run build` builds both. TypeScript 7 typechecks and builds the MCP runtime. The web ts-loader uses its workspace-local TypeScript 7 peer. ESLint uses TypeScript 6 because `typescript-eslint` does not support TypeScript 7 yet.
 
 `docker/openscad.Dockerfile` uses Node 26 build stages and a distroless `cc-debian12:nonroot` runtime with Node 26, `libatomic` and production dependencies only. The runtime runs as UID 1000, reads `/app/web/dist` and writes only `/workspace` and `/tmp`.
 
