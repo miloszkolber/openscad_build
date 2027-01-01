@@ -26,8 +26,8 @@
     "react": "^19.3.1",
     "react-dom": "^19.3.1",
     "style-loader": "^4.0.0",
-    "ts-loader": "^10.0.0",
-    "webpack": "^5.114.2",
+    "ts-loader": "^10.0.1",
+    "webpack": "^5.114.5",
     "webpack-cli": "^7.3.3"
   }
 }
